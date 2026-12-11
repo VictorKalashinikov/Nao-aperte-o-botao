@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Não aperte o botão</title>
+    <style>
+        div#botao {
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            background-color: red;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="titulo">Não toque no botão</h1>
+    <div id="botao">
+
+    </div>
+
+
+    <script>
+        var botao = window.document.querySelector('div#botao')
+        botao.addEventListener('click', clicar)
+
+        function clicar() {
+            window.document.body.style.background = 'black'
+            botao.style.background = 'black'
+        }
+    </script>
+</body>
+</html>
